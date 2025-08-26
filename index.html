@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ГДЕ ГИБДД? — Карта постов, заметки водителей и скидки на АЗС до 30%</title>
+  <meta name="description" content="ГДЕ ГИБДД? — живая карта постов ГАИ, предупреждения от водителей, заметки и топливные промокоды. Экономь до 30% на АЗС и езди спокойнее." />
+  <meta property="og:title" content="ГДЕ ГИБДД? — живая карта постов и скидки на АЗС" />
+  <meta property="og:description" content="Оповещения в реальном времени, заметки от водителей и промокоды на топливо до 30%." />
+  <meta name="theme-color" content="#0b1220" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .glow { box-shadow: 0 0 0 2px rgba(255,255,255,.04) inset, 0 10px 40px rgba(0,0,0,.4); }
+    .grid-bg { background: radial-gradient(ellipse at top left, rgba(255,255,255,.06), transparent 40%),
+                             radial-gradient(ellipse at bottom right, rgba(255,255,255,.06), transparent 40%);
+               backdrop-filter: blur(2px); }
+  </style>
+</head>
+<body class="bg-slate-950 text-white selection:bg-red-600/30">
+
+  <header class="relative overflow-hidden">
+    <div class="absolute inset-0 pointer-events-none opacity-40 bg-[radial-gradient(circle_at_20%_10%,#ef4444_0%,transparent_20%),radial-gradient(circle_at_80%_30%,#22d3ee_0%,transparent_22%),radial-gradient(circle_at_60%_80%,#a78bfa_0%,transparent_18%)]"></div>
+    <div class="relative max-w-6xl mx-auto px-6 pt-16 pb-14">
+      <div class="flex flex-col items-center text-center gap-6">
+        <span class="inline-flex items-center gap-2 text-xs uppercase tracking-widest text-slate-300/80 bg-white/5 border border-white/10 px-3 py-1 rounded-full">
+          <span>⚡ Реальные оповещения</span>
+          <span class="w-1 h-1 rounded-full bg-emerald-400"></span>
+          <span>⛽ Выгода до 30%</span>
+        </span>
+        <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold leading-tight">
+          ГДЕ ГИБДД?<br class="hidden sm:block"> Карта постов + заметки + топливные бонусы
+        </h1>
+        <p class="text-slate-300 max-w-2xl">
+          Узнай расположение постов, делись с друзьями и получай скидки на АЗС до <b class="text-white">30%</b> у партнёров.
+        </p>
+        <div class="flex flex-wrap justify-center gap-3">
+          <a href="#" class="rounded-2xl bg-red-600 hover:bg-red-500 active:scale-[.99] px-6 py-3 font-semibold shadow-lg shadow-red-600/20">Открыть доступ</a>
+          <a href="#features" class="rounded-2xl bg-white/10 hover:bg-white/20 px-6 py-3 font-semibold border border-white/10">Как это работает</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="max-w-6xl mx-auto px-6 py-16">
+    <h2 class="text-3xl sm:text-4xl font-bold mb-8">Функции</h2>
+    <div class="grid md:grid-cols-3 gap-5">
+      <div class="bg-white/5 border border-white/10 rounded-2xl p-5">📍 Живые метки</div>
+      <div class="bg-white/5 border border-white/10 rounded-2xl p-5">💬 Заметки и фото</div>
+      <div class="bg-white/5 border border-white/10 rounded-2xl p-5">⛽ Скидки на топливо</div>
+    </div>
+  </section>
+
+  <footer class="border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-6 py-8 text-sm text-slate-400 flex flex-col md:flex-row items-center justify-between gap-3">
+      <div>© 2025 «ГДЕ ГИБДД?» Сообщество водителей</div>
+    </div>
+  </footer>
+
+</body>
+</html>
